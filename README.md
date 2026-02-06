@@ -39,11 +39,10 @@ jupyter-book clean epidemic_dw_book/
 - numpy
 - matplotlib
 - seaborn
-- scikit-learn
 
 ## Author
 
-Your Name
+Philemon Shikamusenge
 
 ## License
 
