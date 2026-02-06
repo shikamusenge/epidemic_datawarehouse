@@ -1,0 +1,14 @@
+# Table of contents
+format: jb-book
+root: intro
+chapters:
+  - file: data_sources
+    title: Data Sources
+  - file: 01_extract_load
+    title: "1. Extract & Load"
+  - file: 02_clean_transform
+    title: "2. Clean & Transform"
+  - file: 03_analysis
+    title: "3. Analysis & Mining"
+  - file: references
+    title: References

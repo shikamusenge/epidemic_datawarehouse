@@ -1,0 +1,57 @@
+# Book settings
+title: Epidemic Data Warehouse & Data Mining
+author: Your Name
+copyright: "2026"
+logo: ""
+
+# Force re-execution of notebooks on each build
+execute:
+  execute_notebooks: auto
+  timeout: 100
+
+# Define the name of the latex output file for PDF builds
+latex:
+  latex_documents:
+    targetname: epidemic_dw_book.tex
+
+# Add a bibtex file so that we can create citations
+bibtex_bibfiles:
+  - references.bib
+
+# Information about where the book exists on the web
+repository:
+  url: https://github.com/yourusername/epidemic-dw-book
+  path_to_book: docs
+  branch: main
+
+# Add GitHub buttons to your book
+html:
+  use_issues_button: true
+  use_repository_button: true
+  use_edit_page_button: true
+
+# Launch button configuration
+launch_buttons:
+  notebook_interface: jupyterlab
+  binderhub_url: ""
+
+# Parse and render settings
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - colon_fence
+    - deflist
+    - dollarmath
+    - html_admonition
+    - html_image
+    - linkify
+    - replacements
+    - smartquotes
+    - substitution
+    - tasklist
+
+# Sphinx configuration
+sphinx:
+  config:
+    html_theme_options:
+      navigation_with_keys: true
